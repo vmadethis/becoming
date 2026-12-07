@@ -1,0 +1,7 @@
+[package]
+name = "selfinvariant"
+version = "0.1.0"
+edition = "2024"
+description = "石堆 05 实验：自己 = 例外最少的那条规律（F 自己分 / M1 一个模型 / Mk 各存一套）"
+
+[dependencies]

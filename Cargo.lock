@@ -2028,6 +2028,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "selfinvariant"
+version = "0.1.0"
+
+[[package]]
 name = "selfkeep"
 version = "0.1.0"
 

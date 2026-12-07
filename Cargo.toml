@@ -9,6 +9,7 @@ members = [
     "crates/sandbox",
     "crates/selfkeep",
     "crates/selfworld",
+    "crates/selfinvariant",
 ]
 resolver = "2"
 
